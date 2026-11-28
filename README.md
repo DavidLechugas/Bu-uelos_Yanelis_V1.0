@@ -34,11 +34,3 @@ cd frontend
 npm run lint; npm run test; npm run build
 npm run dev                # :5173, proxy /api -> 127.0.0.1:8080
 ```
-
-## Documentación
-
-- `CLAUDE.md` y `AGENTS.md`: contexto, estado y reglas para agentes.
-- `docs/AUTH.md`: diseño de la autenticación.
-- `docs/DEPLOY.md`: despliegue en Cloudflare, Render y Atlas.
-
-Las credenciales viven solo en los paneles de Render y Atlas, nunca en el repositorio.
